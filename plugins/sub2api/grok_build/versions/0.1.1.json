@@ -1,0 +1,9 @@
+{
+  "version": "0.1.1",
+  "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-grok_build-v0.1.1/grok_build-0.1.1.s2plugin",
+  "sha256": "0bc523f99d731c640995f171df398da60eccc0ca430546c205f7cd0537481944",
+  "size": 21508827,
+  "host_compat": ">=0.1.321 <0.2.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-grok_build-v0.1.1",
+  "source_digest": "sha256:108a122e5a012cd071769e57f3eeec328b9c1043b597515859830c4b2735c44b"
+}

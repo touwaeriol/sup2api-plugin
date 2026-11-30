@@ -1,0 +1,15 @@
+{
+  "key": "grok_build",
+  "publisher": "sub2api",
+  "name": {
+    "zh": "xAI（Grok Build）",
+    "en": "xAI (Grok Build)"
+  },
+  "description": {
+    "zh": "通过官方 xAI Grok Build 登录（OAuth PKCE、设备码或一次性 Web SSO 转换）提供 /v1/responses、/v1/chat/completions、/v1/images/generations、/v1/images/edits 以及 Grok Imagine 视频与语音接口（/grok/v1/videos/*、/grok/v1/tts、/grok/v1/stt）。出站请求完整对齐官方 xai-org/grok-build 1.0.45 请求头、cli-chat-proxy.grok.com 的 zstd 压缩与 Rust sub2api-grok-cli 的 rustls HTTP/2 传输栈。",
+    "en": "Serves /v1/responses, /v1/chat/completions, /v1/images/generations, /v1/images/edits and Grok Imagine video/audio endpoints (/grok/v1/videos/*, /grok/v1/tts, /grok/v1/stt) using official xAI Grok Build logins (OAuth PKCE, Device Code, or ephemeral Web SSO conversion). Outbound traffic aligns with official xai-org/grok-build v1.0.45 headers, zstd compression toward cli-chat-proxy.grok.com, and the Rust sub2api-grok-cli rustls HTTP/2 transport."
+  },
+  "repo": "touwaeriol/sup2api",
+  "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/grok-build",
+  "builtin": true
+}
