@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-11-25T15:19:15Z",
+  "generated_at": "2026-11-30T12:27:50Z",
   "publishers": [
     {
       "id": "sub2api",
@@ -101,13 +101,22 @@
         "zh": "ChatGPT（Codex）"
       },
       "description": {
-        "en": "Serves /v1/responses (including its WebSocket mode) and, through the core's conversion, /v1/chat/completions, /v1/images/generations and /v1/images/edits (the Responses image_generation tool; use the image model gpt-image-2) from your own ChatGPT subscription through the Codex CLI's logins: device code or Sign in with Codex. Only for the account owner's own use with their own ChatGPT subscription; do not pool several people's accounts or resell access (this violates OpenAI's terms). By default requests identify themselves truthfully as sup2api (originator: sup2api, User-Agent: sup2api-codex/<version>); both can be set per account or in the plugin settings. The plugin sends no x-codex-* headers, does not imitate the Codex CLI's TLS fingerprint and adds no Codex system prompt.",
-        "zh": "用你自己的 ChatGPT 订阅提供 /v1/responses（含 WebSocket 模式），并经核心转换提供 /v1/chat/completions、/v1/images/generations 和 /v1/images/edits（Responses 的 image_generation 工具；生图模型写 gpt-image-2）；通过 Codex CLI 的登录方式授权：设备码登录或 Sign in with Codex。仅用于账号所有者用自己的 ChatGPT 订阅自用；不得把多人账号做成号池对外出售（违反 OpenAI 条款）。请求默认如实标明来源为 sup2api（originator: sup2api，User-Agent: sup2api-codex/<版本>），两者都可以在账号上或插件设置中自定义。插件不发 x-codex-* 头、不仿 Codex CLI 的 TLS 指纹，也不注入 Codex 系统提示词。"
+        "en": "Serves HTTP /v1/responses and, through the core's conversion, /v1/chat/completions, /v1/images/generations and /v1/images/edits (the Responses image_generation tool; use the image model gpt-image-2) from your own ChatGPT subscription through the Codex CLI's logins: device code or Sign in with Codex. Only for the account owner's own use with their own ChatGPT subscription; do not pool several people's accounts or resell access (this violates OpenAI's terms). Outbound traffic aligns with the official Codex CLI (originator: codex_cli_rs, User-Agent: codex_cli_rs/0.172.0, version, x-codex-* headers, ResponsesApiRequest wire schema, zstd HTTP /responses request compression, and the plugin-managed sub2api-codex-cli TLS/HTTP transport); originator and User-Agent can also be overridden per account or in plugin settings.",
+        "zh": "用你自己的 ChatGPT 订阅提供 HTTP /v1/responses，并经核心转换提供 /v1/chat/completions、/v1/images/generations 和 /v1/images/edits（Responses 的 image_generation 工具；生图模型写 gpt-image-2）；通过 Codex CLI 的登录方式授权：设备码登录或 Sign in with Codex。仅用于账号所有者用自己的 ChatGPT 订阅自用；不得把多人账号做成号池对外出售（违反 OpenAI 条款）。出站请求完整对齐官方 Codex CLI（originator: codex_cli_rs、User-Agent: codex_cli_rs/0.172.0、version、x-codex-* 请求头、ResponsesApiRequest 报文格式、HTTP /responses 的 zstd 压缩，以及插件托管的 sub2api-codex-cli TLS/HTTP 传输栈）；originator 与 User-Agent 也可按账号或在插件设置中覆盖。"
       },
       "repo": "touwaeriol/sup2api",
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/codex",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.3.1",
+          "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.3.1/codex-0.3.1.s2plugin",
+          "sha256": "d581475fd545a52733359e7d178cdbd3b7b349a9bc273672b4f519de3e7087f7",
+          "size": 26392049,
+          "host_compat": ">=0.1.321 <0.2.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.3.1",
+          "source_digest": "sha256:fed07765b51daf70638c292d16248581063232b5479985ab50d653383916a1d5"
+        },
         {
           "version": "0.2.3",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.2.3/codex-0.2.3.s2plugin",
@@ -181,6 +190,32 @@
       ]
     },
     {
+      "key": "grok_build",
+      "publisher": "sub2api",
+      "name": {
+        "en": "xAI (Grok Build)",
+        "zh": "xAI（Grok Build）"
+      },
+      "description": {
+        "en": "Serves /v1/responses, /v1/chat/completions, /v1/images/generations, /v1/images/edits and Grok Imagine video/audio endpoints (/grok/v1/videos/*, /grok/v1/tts, /grok/v1/stt) using official xAI Grok Build logins (OAuth PKCE, Device Code, or ephemeral Web SSO conversion). Outbound traffic aligns with official xai-org/grok-build v1.0.45 headers, zstd compression toward cli-chat-proxy.grok.com, and the Rust sub2api-grok-cli rustls HTTP/2 transport.",
+        "zh": "通过官方 xAI Grok Build 登录（OAuth PKCE、设备码或一次性 Web SSO 转换）提供 /v1/responses、/v1/chat/completions、/v1/images/generations、/v1/images/edits 以及 Grok Imagine 视频与语音接口（/grok/v1/videos/*、/grok/v1/tts、/grok/v1/stt）。出站请求完整对齐官方 xai-org/grok-build 1.0.45 请求头、cli-chat-proxy.grok.com 的 zstd 压缩与 Rust sub2api-grok-cli 的 rustls HTTP/2 传输栈。"
+      },
+      "repo": "touwaeriol/sup2api",
+      "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/grok-build",
+      "builtin": true,
+      "versions": [
+        {
+          "version": "0.1.1",
+          "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-grok_build-v0.1.1/grok_build-0.1.1.s2plugin",
+          "sha256": "0bc523f99d731c640995f171df398da60eccc0ca430546c205f7cd0537481944",
+          "size": 21508827,
+          "host_compat": ">=0.1.321 <0.2.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-grok_build-v0.1.1",
+          "source_digest": "sha256:108a122e5a012cd071769e57f3eeec328b9c1043b597515859830c4b2735c44b"
+        }
+      ]
+    },
+    {
       "key": "mailer",
       "publisher": "sub2api",
       "name": {
@@ -221,6 +256,15 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/moderation",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.13.1",
+          "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-moderation-v0.13.1/moderation-0.13.1.s2plugin",
+          "sha256": "4028a851aa93a9fe1ac105174f26233b20dfd4d499e190a4d1076c09474d7dcd",
+          "size": 17109027,
+          "host_compat": ">=0.1.304 <0.2.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-moderation-v0.13.1",
+          "source_digest": "sha256:15801ac8e3df424def1ace194c7cb57c8c0c9e710ef62cf1691311fa90f2e2e1"
+        },
         {
           "version": "0.13.0",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-moderation-v0.13.0/moderation-0.13.0.s2plugin",
