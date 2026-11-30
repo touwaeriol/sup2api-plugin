@@ -8,7 +8,7 @@ inputs:
     description: Commit (or branch/tag) of touwaeriol/sup2api to build the tool from.
     # Pinned: a branch would let any push to sup2api change what every
     # registry check runs. Bump deliberately when the tool changes.
-    default: 795de1da5e15fd0c38c7522e6c3d0e915cc60c1d # touwaeriol/sup2api develop, 2026-11-24
+    default: 57749e0073fcbf190010c76d7a391d4096e052ca # touwaeriol/sup2api develop, 2026-11-30
 runs:
   using: composite
   steps:
