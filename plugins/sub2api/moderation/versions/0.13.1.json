@@ -1,0 +1,9 @@
+{
+  "version": "0.13.1",
+  "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-moderation-v0.13.1/moderation-0.13.1.s2plugin",
+  "sha256": "4028a851aa93a9fe1ac105174f26233b20dfd4d499e190a4d1076c09474d7dcd",
+  "size": 17109027,
+  "host_compat": ">=0.1.304 <0.2.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-moderation-v0.13.1",
+  "source_digest": "sha256:15801ac8e3df424def1ace194c7cb57c8c0c9e710ef62cf1691311fa90f2e2e1"
+}
