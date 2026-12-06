@@ -26,6 +26,16 @@ function parse(text) {
   }
 }
 
+// code puts PR-derived text in an inline code span, long enough to hold
+// its backticks, with control characters replaced (as the tool's summary).
+function code(text) {
+  const s = String(text ?? '').replace(/[\u0000-\u001f\u007f]/g, '\ufffd');
+  const runs = s.match(/`+/g) ?? [];
+  const fence = '`'.repeat(Math.max(0, ...runs.map((r) => r.length)) + 1);
+  const pad = s.startsWith('`') || s.endsWith('`') ? ' ' : '';
+  return `${fence}${pad}${s}${pad}${fence}`;
+}
+
 function render({ result, summary, sha, base, runUrl }) {
   const extra = [
     ['目标分支（版本只登记到 develop，main 只接受从本仓库 develop 晋级的 PR）', process.env.TARGET_OUTCOME],
@@ -43,6 +53,14 @@ function render({ result, summary, sha, base, runUrl }) {
     '',
   ];
   if (!result) lines.push('> 没有拿到检查结果（result.json），请看运行记录。', '');
+  const appended = (result?.versions ?? []).filter((v) => Array.isArray(v?.appended) && v.appended.length > 0);
+  if (appended.length > 0) {
+    lines.push('**给已发布版本追加平台**（只改登记处：之后的安装和更新按新平台取包，已装的版本不受影响）：', '');
+    for (const v of appended) {
+      lines.push(`- ${code(v.plugin)} ${code(v.version)}：追加 ${v.appended.map(code).join('、')}，现有平台 ${(v.platforms ?? []).map(code).join('、')}`);
+    }
+    lines.push('');
+  }
   if (summary) {
     const cut = summary.length > MAX_SUMMARY;
     lines.push('---', '', cut ? summary.slice(0, MAX_SUMMARY) : summary);

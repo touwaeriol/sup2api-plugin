@@ -67,8 +67,16 @@ sub2api-plugin index --registry . --out index.json                            # 
 
 ## 三、发布新版本（检查通过即可合并）
 
-1. 在插件仓库里提高 `manifest.json` 的 `version`，用 `sub2api-plugin pack` 打出 `.s2plugin`（包里的 `source.json` 记录源码摘要，登记时写进版本文件的 `source_digest`）。
-2. 在插件仓库（即 `plugin.json` 的 `repo`）发一个 GitHub Release，把 `.s2plugin` 作为附件上传，Release 说明写清这一版的改动（商店里“更新说明”链接到这个页面）。tag 只能是 `v<版本>`、`<key>-v<版本>` 或 `plugin-<key>-v<版本>` 三种之一，版本必须与包里的 `manifest.json` 一致（例如 `v1.2.0`、`hello-v1.2.0`、`plugin-hello-v1.2.0`）。一个仓库放多个插件时请用带 key 的形式。**一个 Release 只放一个 `.s2plugin`**；发布后不要替换附件，否则 sha256 对不上，已登记的版本将无法安装。
+1. 在插件仓库里提高 `manifest.json` 的 `version`（`hostCompat` 须排除 0.1.325 以前的核心，例如 `>=0.1.325 <0.2.0`），每个平台各打一个包（包里的 `source.json` 记录源码摘要，登记时写进版本文件的 `source_digest`）：
+
+   ```sh
+   sub2api-plugin pack --dir . --shared-only --out-dir out                         # 共用部分，只打一次：out/<key>-<版本>-shared.tar
+   sub2api-plugin build --dir . --out stage-amd64 --platforms linux/amd64          # 在各平台上编译该平台的二进制
+   sub2api-plugin pack --dir . --shared out/<key>-<版本>-shared.tar --runtimes stage-amd64 --platform linux/amd64 --out-dir out
+   # linux/arm64 同理，然后核对各平台包：
+   sub2api-plugin compare out/*.s2plugin
+   ```
+2. 在插件仓库（即 `plugin.json` 的 `repo`）发一个 GitHub Release，把 `.s2plugin` 作为附件上传，Release 说明写清这一版的改动（商店里“更新说明”链接到这个页面）。tag 只能是 `v<版本>`、`<key>-v<版本>` 或 `plugin-<key>-v<版本>` 三种之一，版本必须与包里的 `manifest.json` 一致（例如 `v1.2.0`、`hello-v1.2.0`、`plugin-hello-v1.2.0`）。一个仓库放多个插件时请用带 key 的形式。附件是各平台包 `<key>-<版本>-<os>-<arch>.s2plugin`（平台 `linux-amd64`、`linux-arm64`），建议也上传 `<key>-<版本>-shared.tar`，以后追加平台要用它；一个 Release 只放一个插件版本。发布后不要替换附件，否则 sha256 对不上，已登记的版本将无法安装。
 3. 在本仓库的 fork 里生成版本文件：
 
    ```sh
@@ -78,8 +86,16 @@ sub2api-plugin index --registry . --out index.json                            # 
 
    发布者 `sub2api` 的插件可以只写 key（`--plugin codex`）。**一个仓库发布多个插件时必须带 `--tag`**（例如第一方插件都在 `touwaeriol/sup2api`）：不带时工具取的是整个仓库的最新 Release，很可能是别的插件或核心的 Release。
 
-   工具会下载附件、计算 sha256 和大小、读取包内清单，写出 `plugins/<publisher>/<key>/versions/<version>.json`。请勿手改这个文件。设置了 `GITHUB_TOKEN` 环境变量时工具会带上它，避免 GitHub API 限流。
+   工具会下载全部平台包、计算 sha256 和大小、读取包内清单，写出 `plugins/<publisher>/<key>/versions/<version>.json`，`artifacts` 按平台列出各包。请勿手改这个文件。设置了 `GITHUB_TOKEN` 环境变量时工具会带上它，避免 GitHub API 限流。
 4. 向 `develop` 提 PR（只包含这一个版本文件）。提交 PR 的账号必须在发布者的 `github` 列表里。`check` 会重新下载包并核对，并在 PR 评论里列出与上一版相比新增的宿主权限（标出高风险项）、用户权限、数据库迁移和出口域名。检查通过即可合并；合并后测试频道的索引随即更新（raw 地址有几分钟缓存），在核心的插件市场切到测试频道即可看到；维护者把 `develop` 晋级到 `main` 后出现在正式频道。
+
+**给已发布的版本追加平台**：用 Release 里的 `<key>-<版本>-shared.tar` 在新平台上打包（`pack --shared … --platform <os/arch>`），`compare` 核对新包与已有的平台包，把新包上传到同一个 Release（不要替换已有附件），然后：
+
+```sh
+sub2api-plugin registry add-artifact --registry . --plugin acme/hello --tag v1.2.0 --platform linux/arm64
+```
+
+它只给版本文件的 `artifacts` 加一个键，已有的键不动；向 `develop` 提 PR，检查通过即可合并。追加只影响之后的安装和更新。以前用单包登记的版本不能追加平台。
 
 ## 四、弃用与下架
 

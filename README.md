@@ -40,16 +40,21 @@ CODEOWNERS                              由 sub2api-plugin registry codeowners �
 - **插件身份**是发布者加 key：两个发布者可以各有一个同名 key 的插件，按目录区分。发布者 id 由小写字母和数字组成，中间可以有单个 `_`（不以 `_` 结尾），至多 25 字节；发布者 `sub2api` 的插件 id 就是 key，其他发布者的插件 id 是 `_<publisher>__<key>`，不能超过 30 字节。命令行里写插件用 `<publisher>/<key>`，只写 key 指 `sub2api` 的插件。
 - **发布者**：`id`、中英文 `name`、可选 `homepage`、`github`（允许为该发布者提交版本的 GitHub 账号：CI 检查与 CODEOWNERS 用它，也写进索引，控制台会显示）、`trust`（`official` / `verified` / `community`）、`status`（`active` / `revoked`；撤销后其插件在商店中被标记且不能安装）。
 - **插件**：`key`、`publisher`、中英文 `name` 与 `description`、`repo`（`owner/name`，包只能来自这个仓库的 Release）、可选 `source`、`builtin`、`deprecated`。
-- **版本**：`version`（语义化版本，不带 `+build` 后缀）、`url`（必须是 `https://github.com/<repo>/releases/download/<tag>/<文件>.s2plugin`）、`release_url`（同一 tag 的 Release 页面 `https://github.com/<repo>/releases/tag/<tag>`，商店里作为“更新说明”链接）、`sha256`、`size`、`host_compat`、可选 `source_digest`（包里 `source.json` 记录的源码摘要，`sub2api-plugin pack` 写入；sup2api 的 CI 用它发现“源码变了却没升版本”）、可选 `deprecated`。版本文件合并后不能再改，只能新增 `deprecated` 字段。
+- **版本**：`version`（语义化版本，不带 `+build` 后缀）、`release_url`（同一 tag 的 Release 页面 `https://github.com/<repo>/releases/tag/<tag>`，商店里作为“更新说明”链接）、`host_compat`、可选 `source_digest`（包里 `source.json` 记录的源码摘要，`sub2api-plugin pack` 写入；sup2api 的 CI 用它发现“源码变了却没升版本”）、可选 `deprecated`，以及包的地址，二选一：
+  - **按平台**（新版本的写法）：`artifacts`，键是平台 `linux-amd64`、`linux-arm64`，值是该平台包的 `url`（`https://github.com/<repo>/releases/download/<tag>/<key>-<版本>-<os>-<arch>.s2plugin`）、`sha256`、`size`。每个平台一个包，包里只带该平台的二进制，同一版本的各平台包除 `runtimes/` 外完全相同。`host_compat` 必须排除 0.1.325 以前的核心（老核心不读 `artifacts`）。核心安装或更新前检查集群里所有在线节点的平台都有包，缺了就标“不支持”。
+  - **单包**（以前登记的版本）：顶层 `url`、`sha256`、`size`，一个包带两个平台，照旧可用。
+
+  版本文件合并后不能再改，只能新增 `deprecated` 字段；按平台的版本还可以追加新平台的键（`sub2api-plugin registry add-artifact`），已有的键不能改、不能删。追加只改登记处：对之后的安装和更新生效，已经装好的版本不变。
 
 ## 审核规则
 
-每个目标为 `develop` 或 `main` 的 PR 都由 `check` 工作流运行 `sub2api-plugin registry check`（晋级 PR 加 `--promotion`，见上）：校验全部文件；对新增或改动的版本，下载 Release 上的包，核对 sha256、大小、`source_digest`，并解包核对清单里的 key、version、hostCompat、publisher；把与上一版相比的权限、数据库迁移、出口域名变化写进 PR 评论。一个 PR 只能改动一个发布者名下的文件（`publishers/<id>.json` 和 `plugins/<id>/`，发布者按路径判断）。
+每个目标为 `develop` 或 `main` 的 PR 都由 `check` 工作流运行 `sub2api-plugin registry check`（晋级 PR 加 `--promotion`，见上）：校验全部文件；对新增或改动的版本，下载 Release 上的包，核对 sha256、大小、`source_digest`，并解包核对清单里的 key、version、hostCompat、publisher（按平台的版本逐个平台包核对：只带该平台、有该平台的主二进制和 exec helper、各平台包共用部分一致；追加的平台键还要与已登记的包是同一版本）；把与上一版相比的权限、数据库迁移、出口域名变化写进 PR 评论。一个 PR 只能改动一个发布者名下的文件（`publishers/<id>.json` 和 `plugins/<id>/`，发布者按路径判断）。
 
 | 改动 | 审核方式 |
 |---|---|
 | 已登记插件新增版本（提交者在发布者的 `github` 列表里） | 自动检查通过即可合并 |
 | 给已有版本加 `deprecated` | 自动检查通过即可合并 |
+| 给按平台的已有版本追加平台键（`registry add-artifact`） | 自动检查通过即可合并 |
 | 新发布者入驻 | 人工审核 |
 | 新增插件 | 人工审核 |
 | 修改 `plugin.json`（含整体弃用、改 `repo`） | 人工审核 |
