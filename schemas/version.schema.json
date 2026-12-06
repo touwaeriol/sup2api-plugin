@@ -2,15 +2,12 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/touwaeriol/sup2api-plugin/main/schemas/version.schema.json",
   "title": "Sub2API plugin registry version",
-  "description": "plugins/<publisher>/<key>/versions/<version>.json, written by `sub2api-plugin registry add-version`. Once merged only `deprecated` may be added.",
+  "description": "plugins/<publisher>/<key>/versions/<version>.json, written by `sub2api-plugin registry add-version`. A version lists its packages either per platform (artifacts; required for cores from 0.1.325, see host_compat) or, as versions registered before, as one package (url, sha256, size) serving every platform. Once merged only `deprecated` may be added, and a version with artifacts may gain platform keys (`sub2api-plugin registry add-artifact`); a listed key never changes or goes. The registry check enforces that against the base branch, which a schema cannot.",
   "type": "object",
   "additionalProperties": false,
   "required": [
     "version",
-    "url",
     "release_url",
-    "sha256",
-    "size",
     "host_compat"
   ],
   "properties": {
@@ -20,7 +17,7 @@
       "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(-[0-9A-Za-z-]+(\\.[0-9A-Za-z-]+)*)?$"
     },
     "url": {
-      "description": "Release asset of the plugin's repo: https://github.com/<repo>/releases/download/<tag>/<file>.s2plugin",
+      "description": "Older single-package form: the release asset of the plugin's repo, https://github.com/<repo>/releases/download/<tag>/<file>.s2plugin, serving every platform. Not with artifacts.",
       "type": "string",
       "pattern": "^https://github\\.com/[^/]+/[^/]+/releases/download/[^/\\s?#]+/[^/\\s?#]+\\.s2plugin$"
     },
@@ -30,20 +27,49 @@
       "pattern": "^https://github\\.com/[^/]+/[^/]+/releases/tag/[^/\\s]+$"
     },
     "sha256": {
-      "description": "Lower-case hex SHA-256 of the .s2plugin file.",
+      "description": "Older single-package form: lower-case hex SHA-256 of the .s2plugin file. Not with artifacts.",
       "type": "string",
       "pattern": "^[0-9a-f]{64}$"
     },
     "size": {
-      "description": "Size of the .s2plugin file in bytes (at most PluginPackageMaxBytes, 64 MiB).",
+      "description": "Older single-package form: size of the .s2plugin file in bytes (at most PluginPackageMaxBytes, 64 MiB). Not with artifacts.",
       "type": "integer",
       "minimum": 1,
       "maximum": 67108864
     },
     "host_compat": {
-      "description": "manifest.hostCompat, a semver constraint on the core version.",
+      "description": "manifest.hostCompat, a semver constraint on the core version. A version with artifacts must not admit a core older than 0.1.325 (the first that reads artifacts); the registry check enforces it.",
       "type": "string",
       "minLength": 1
+    },
+    "artifacts": {
+      "description": "The package of each platform, keyed by <os>-<arch> (the store platforms). Each is a release asset named <key>-<version>-<os>-<arch>.s2plugin carrying that platform's runtimes only; the packages of a version share everything but runtimes/. Keys may be added to a published version, never changed or removed.",
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "enum": [
+          "linux-amd64",
+          "linux-arm64"
+        ]
+      },
+      "properties": {
+        "linux-amd64": {
+          "$ref": "#/$defs/artifact",
+          "properties": {
+            "url": {
+              "pattern": "-linux-amd64\\.s2plugin$"
+            }
+          }
+        },
+        "linux-arm64": {
+          "$ref": "#/$defs/artifact",
+          "properties": {
+            "url": {
+              "pattern": "-linux-arm64\\.s2plugin$"
+            }
+          }
+        }
+      }
     },
     "source_digest": {
       "description": "The digest of the plugin sources the package was built from, read from its source.json (written by sub2api-plugin pack); absent for packages without one.",
@@ -87,6 +113,74 @@
           "$ref": "#/$defs/localized"
         }
       }
+    },
+    "artifact": {
+      "description": "One platform's package.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "sha256",
+        "size"
+      ],
+      "properties": {
+        "url": {
+          "description": "Release asset of the plugin's repo: https://github.com/<repo>/releases/download/<tag>/<key>-<version>-<os>-<arch>.s2plugin",
+          "type": "string",
+          "pattern": "^https://github\\.com/[^/]+/[^/]+/releases/download/[^/\\s?#]+/[^/\\s?#]+\\.s2plugin$"
+        },
+        "sha256": {
+          "description": "Lower-case hex SHA-256 of the .s2plugin file; each platform's package is a different file.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "size": {
+          "description": "Size of the .s2plugin file in bytes (at most PluginPackageMaxBytes, 64 MiB).",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 67108864
+        }
+      }
     }
-  }
+  },
+  "oneOf": [
+    {
+      "title": "per platform",
+      "required": [
+        "artifacts"
+      ],
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "url"
+            ]
+          },
+          {
+            "required": [
+              "sha256"
+            ]
+          },
+          {
+            "required": [
+              "size"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "one package (older)",
+      "required": [
+        "url",
+        "sha256",
+        "size"
+      ],
+      "not": {
+        "required": [
+          "artifacts"
+        ]
+      }
+    }
+  ]
 }
