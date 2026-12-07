@@ -1,0 +1,13 @@
+{
+  "version": "0.6.1",
+  "host_compat": ">=0.3.0 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-gemini-v0.6.1",
+  "source_digest": "sha256:f2522edc444d94cd1866929af8d1c2a199b22b6aa3fb1789831f8c0e65a482b6",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-gemini-v0.6.1/gemini-0.6.1-linux-amd64.s2plugin",
+      "sha256": "80ea938390be15d8ed772c15b3ef9304dc84c9232821c21888e2176f622a4aa3",
+      "size": 8658385
+    }
+  }
+}
