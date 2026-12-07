@@ -1,0 +1,13 @@
+{
+  "version": "0.3.1",
+  "host_compat": ">=0.3.0 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-azure_openai-v0.3.1",
+  "source_digest": "sha256:c3732e906f81dce792713ccdd18b3fdf033909762bbbed8fe86ac19484a9cc36",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-azure_openai-v0.3.1/azure_openai-0.3.1-linux-amd64.s2plugin",
+      "sha256": "dc6153428b4ef344de0ee2b7d1a908180474ae46c242bd56ee422b181357bcb0",
+      "size": 8532854
+    }
+  }
+}

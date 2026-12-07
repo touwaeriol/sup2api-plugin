@@ -1,0 +1,13 @@
+{
+  "version": "0.3.1",
+  "host_compat": ">=0.3.0 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-vertex-v0.3.1",
+  "source_digest": "sha256:1167a7c2fd6013ad31e634cf8d21ee83867f4f0c3c0da7be9971af15df5a9d3f",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-vertex-v0.3.1/vertex-0.3.1-linux-amd64.s2plugin",
+      "sha256": "9d0765f4694ac9f23a0a5f4e3af2298e46cfe3dead2b2b2429bc4e4a23db8bfa",
+      "size": 8642107
+    }
+  }
+}
