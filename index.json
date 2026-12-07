@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-11-30T12:27:50Z",
+  "generated_at": "2026-12-07T12:42:22Z",
   "publishers": [
     {
       "id": "sub2api",
@@ -33,13 +33,38 @@
       "builtin": true,
       "versions": [
         {
+          "version": "0.6.1",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-anthropic-v0.6.1",
+          "source_digest": "sha256:8972ff9514547975e720e9ea7d0378bc210a07aee6eb50b8a3731f0f52c15e5e",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-anthropic-v0.6.1/anthropic-0.6.1-linux-amd64.s2plugin",
+              "sha256": "60243612fdde13b985436c251f120c16d53513bbd276bab86cd8ab3e354c7440",
+              "size": 8527578
+            }
+          }
+        },
+        {
           "version": "0.4.0",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-anthropic-v0.4.0/anthropic-0.4.0.s2plugin",
           "sha256": "eb0719bb0ed6955266c444abb84cf511f9ecb6d73d721fa3f0d96b660c025108",
           "size": 15117676,
           "host_compat": ">=0.1.304 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-anthropic-v0.4.0",
-          "source_digest": "sha256:8dfa359ab7aa1019be64906bc315c01e70bd8cbc9a6fea7a0f3bcdaf88b9420f"
+          "source_digest": "sha256:8dfa359ab7aa1019be64906bc315c01e70bd8cbc9a6fea7a0f3bcdaf88b9420f",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-anthropic-v0.4.0/anthropic-0.4.0.s2plugin",
+              "sha256": "eb0719bb0ed6955266c444abb84cf511f9ecb6d73d721fa3f0d96b660c025108",
+              "size": 15117676
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-anthropic-v0.4.0/anthropic-0.4.0.s2plugin",
+              "sha256": "eb0719bb0ed6955266c444abb84cf511f9ecb6d73d721fa3f0d96b660c025108",
+              "size": 15117676
+            }
+          }
         }
       ]
     },
@@ -58,13 +83,38 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/azure-openai",
       "versions": [
         {
+          "version": "0.3.1",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-azure_openai-v0.3.1",
+          "source_digest": "sha256:c3732e906f81dce792713ccdd18b3fdf033909762bbbed8fe86ac19484a9cc36",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-azure_openai-v0.3.1/azure_openai-0.3.1-linux-amd64.s2plugin",
+              "sha256": "dc6153428b4ef344de0ee2b7d1a908180474ae46c242bd56ee422b181357bcb0",
+              "size": 8532854
+            }
+          }
+        },
+        {
           "version": "0.1.0",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-azure_openai-v0.1.0/azure_openai-0.1.0.s2plugin",
           "sha256": "969d4541981258d7650620e6fe1ff67cdadeffd7de9414aee58fea6414273e6e",
           "size": 15150174,
           "host_compat": ">=0.1.304 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-azure_openai-v0.1.0",
-          "source_digest": "sha256:bac50cef902341560878afe3ed8c24ca42726c50e9571940c5a128fc759d5745"
+          "source_digest": "sha256:bac50cef902341560878afe3ed8c24ca42726c50e9571940c5a128fc759d5745",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-azure_openai-v0.1.0/azure_openai-0.1.0.s2plugin",
+              "sha256": "969d4541981258d7650620e6fe1ff67cdadeffd7de9414aee58fea6414273e6e",
+              "size": 15150174
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-azure_openai-v0.1.0/azure_openai-0.1.0.s2plugin",
+              "sha256": "969d4541981258d7650620e6fe1ff67cdadeffd7de9414aee58fea6414273e6e",
+              "size": 15150174
+            }
+          }
         }
       ]
     },
@@ -83,13 +133,38 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/bedrock",
       "versions": [
         {
+          "version": "0.3.1",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-bedrock-v0.3.1",
+          "source_digest": "sha256:eb1312d21692718a3a8b6f05a5fcd1a3ed4e28d36b1788373e685b19c0f89c8e",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-bedrock-v0.3.1/bedrock-0.3.1-linux-amd64.s2plugin",
+              "sha256": "648dadef8a4e6f1a82fa178d1b413fce95e0dffe4951b9823eb461d6b7d1152a",
+              "size": 8719597
+            }
+          }
+        },
+        {
           "version": "0.1.0",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-bedrock-v0.1.0/bedrock-0.1.0.s2plugin",
           "sha256": "3f58c1027b1c873c7a575114262f7b56325f773afc7a123f08898832639163ae",
           "size": 15212705,
           "host_compat": ">=0.1.304 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-bedrock-v0.1.0",
-          "source_digest": "sha256:a1ebcf2a58e5929dc650d7f85669ba199e93dab3df776aacb9cab9b792d4e628"
+          "source_digest": "sha256:a1ebcf2a58e5929dc650d7f85669ba199e93dab3df776aacb9cab9b792d4e628",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-bedrock-v0.1.0/bedrock-0.1.0.s2plugin",
+              "sha256": "3f58c1027b1c873c7a575114262f7b56325f773afc7a123f08898832639163ae",
+              "size": 15212705
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-bedrock-v0.1.0/bedrock-0.1.0.s2plugin",
+              "sha256": "3f58c1027b1c873c7a575114262f7b56325f773afc7a123f08898832639163ae",
+              "size": 15212705
+            }
+          }
         }
       ]
     },
@@ -109,13 +184,51 @@
       "builtin": true,
       "versions": [
         {
+          "version": "0.7.1",
+          "host_compat": ">=0.3.5 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.7.1",
+          "source_digest": "sha256:40dba0a74ea74285b4378e44fdf70c74b1ec6f391a74d451e8ced0f2959e76e9",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.7.1/codex-0.7.1-linux-amd64.s2plugin",
+              "sha256": "682cb07f7a4d8c22d1c1c154f241928a6cdd4f66e46a3cb9db29e0c55303a4ca",
+              "size": 16094696
+            }
+          }
+        },
+        {
+          "version": "0.6.1",
+          "host_compat": ">=0.3.2 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.6.1",
+          "source_digest": "sha256:3a8146bad4d3c0ecc7ac2b3d1d43ee80a754d91e1c11bedbc90fe178fda765c6",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.6.1/codex-0.6.1-linux-amd64.s2plugin",
+              "sha256": "c294dfdecd2d6d7cb8ceb34bc0045962983f6fb262f46db4ffbdb003c1f0fe97",
+              "size": 16090377
+            }
+          }
+        },
+        {
           "version": "0.3.1",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.3.1/codex-0.3.1.s2plugin",
           "sha256": "d581475fd545a52733359e7d178cdbd3b7b349a9bc273672b4f519de3e7087f7",
           "size": 26392049,
           "host_compat": ">=0.1.321 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.3.1",
-          "source_digest": "sha256:fed07765b51daf70638c292d16248581063232b5479985ab50d653383916a1d5"
+          "source_digest": "sha256:fed07765b51daf70638c292d16248581063232b5479985ab50d653383916a1d5",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.3.1/codex-0.3.1.s2plugin",
+              "sha256": "d581475fd545a52733359e7d178cdbd3b7b349a9bc273672b4f519de3e7087f7",
+              "size": 26392049
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.3.1/codex-0.3.1.s2plugin",
+              "sha256": "d581475fd545a52733359e7d178cdbd3b7b349a9bc273672b4f519de3e7087f7",
+              "size": 26392049
+            }
+          }
         },
         {
           "version": "0.2.3",
@@ -124,7 +237,19 @@
           "size": 15266425,
           "host_compat": ">=0.1.304 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.2.3",
-          "source_digest": "sha256:a36a3b799551768f3ff752d354668eba0797fec4bcac286d9dc8e782485e7aeb"
+          "source_digest": "sha256:a36a3b799551768f3ff752d354668eba0797fec4bcac286d9dc8e782485e7aeb",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.2.3/codex-0.2.3.s2plugin",
+              "sha256": "3d7cb0e23a52aebb5c99300cbee5383e61e4125d7e88ec07391ef8fc0d209588",
+              "size": 15266425
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.2.3/codex-0.2.3.s2plugin",
+              "sha256": "3d7cb0e23a52aebb5c99300cbee5383e61e4125d7e88ec07391ef8fc0d209588",
+              "size": 15266425
+            }
+          }
         },
         {
           "version": "0.2.2",
@@ -133,7 +258,19 @@
           "size": 15264700,
           "host_compat": ">=0.1.304 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.2.2",
-          "source_digest": "sha256:f1810fb294780e9e11bdbb4de23f664b54765572551f7b8171a705fb6e84bf80"
+          "source_digest": "sha256:f1810fb294780e9e11bdbb4de23f664b54765572551f7b8171a705fb6e84bf80",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.2.2/codex-0.2.2.s2plugin",
+              "sha256": "10d5fac5cf801ee0beddd932dd9dd83772ed452436e8876ab184852f32280876",
+              "size": 15264700
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.2.2/codex-0.2.2.s2plugin",
+              "sha256": "10d5fac5cf801ee0beddd932dd9dd83772ed452436e8876ab184852f32280876",
+              "size": 15264700
+            }
+          }
         }
       ]
     },
@@ -159,7 +296,19 @@
           "size": 15588240,
           "host_compat": ">=0.1.311 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-dynweight-v0.7.0",
-          "source_digest": "sha256:774778bd66673e5de9e54faf2f8a32556bf2e1a84c8f57b609b29c45a1b809cc"
+          "source_digest": "sha256:774778bd66673e5de9e54faf2f8a32556bf2e1a84c8f57b609b29c45a1b809cc",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-dynweight-v0.7.0/dynweight-0.7.0.s2plugin",
+              "sha256": "705a95d97cf3b4568cb837201c4e5ac245c609dcda440e8feb4ee5da7251c230",
+              "size": 15588240
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-dynweight-v0.7.0/dynweight-0.7.0.s2plugin",
+              "sha256": "705a95d97cf3b4568cb837201c4e5ac245c609dcda440e8feb4ee5da7251c230",
+              "size": 15588240
+            }
+          }
         }
       ]
     },
@@ -179,13 +328,38 @@
       "builtin": true,
       "versions": [
         {
+          "version": "0.6.1",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-gemini-v0.6.1",
+          "source_digest": "sha256:f2522edc444d94cd1866929af8d1c2a199b22b6aa3fb1789831f8c0e65a482b6",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-gemini-v0.6.1/gemini-0.6.1-linux-amd64.s2plugin",
+              "sha256": "80ea938390be15d8ed772c15b3ef9304dc84c9232821c21888e2176f622a4aa3",
+              "size": 8658385
+            }
+          }
+        },
+        {
           "version": "0.4.1",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-gemini-v0.4.1/gemini-0.4.1.s2plugin",
           "sha256": "64d3da7bdb3c74e27864fcc18668da0da1d3990ea3287709f1e81227cb6bb987",
           "size": 15339854,
           "host_compat": ">=0.1.304 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-gemini-v0.4.1",
-          "source_digest": "sha256:633becb00ee6d162c7a6f9912badb449f00eb91c9fbc497d463b65b8f1c27634"
+          "source_digest": "sha256:633becb00ee6d162c7a6f9912badb449f00eb91c9fbc497d463b65b8f1c27634",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-gemini-v0.4.1/gemini-0.4.1.s2plugin",
+              "sha256": "64d3da7bdb3c74e27864fcc18668da0da1d3990ea3287709f1e81227cb6bb987",
+              "size": 15339854
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-gemini-v0.4.1/gemini-0.4.1.s2plugin",
+              "sha256": "64d3da7bdb3c74e27864fcc18668da0da1d3990ea3287709f1e81227cb6bb987",
+              "size": 15339854
+            }
+          }
         }
       ]
     },
@@ -205,13 +379,38 @@
       "builtin": true,
       "versions": [
         {
+          "version": "0.3.2",
+          "host_compat": ">=0.3.5 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-grok_build-v0.3.2",
+          "source_digest": "sha256:1c7750fe5ade822254fd475746b10f2015c2d7a29fe78129fbb48e77d043a502",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-grok_build-v0.3.2/grok_build-0.3.2-linux-amd64.s2plugin",
+              "sha256": "64c60b79b4f5bd0142172a7ff34f2e98d439be6d7bbc7fc149a263bb4f90b31d",
+              "size": 11912218
+            }
+          }
+        },
+        {
           "version": "0.1.1",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-grok_build-v0.1.1/grok_build-0.1.1.s2plugin",
           "sha256": "0bc523f99d731c640995f171df398da60eccc0ca430546c205f7cd0537481944",
           "size": 21508827,
           "host_compat": ">=0.1.321 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-grok_build-v0.1.1",
-          "source_digest": "sha256:108a122e5a012cd071769e57f3eeec328b9c1043b597515859830c4b2735c44b"
+          "source_digest": "sha256:108a122e5a012cd071769e57f3eeec328b9c1043b597515859830c4b2735c44b",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-grok_build-v0.1.1/grok_build-0.1.1.s2plugin",
+              "sha256": "0bc523f99d731c640995f171df398da60eccc0ca430546c205f7cd0537481944",
+              "size": 21508827
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-grok_build-v0.1.1/grok_build-0.1.1.s2plugin",
+              "sha256": "0bc523f99d731c640995f171df398da60eccc0ca430546c205f7cd0537481944",
+              "size": 21508827
+            }
+          }
         }
       ]
     },
@@ -237,7 +436,19 @@
           "size": 15124734,
           "host_compat": ">=0.1.304 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-mailer-v0.1.5",
-          "source_digest": "sha256:dc7303b2e69124a201d6206e74706d9801b594b09c2fdbadb496b29607297e88"
+          "source_digest": "sha256:dc7303b2e69124a201d6206e74706d9801b594b09c2fdbadb496b29607297e88",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-mailer-v0.1.5/mailer-0.1.5.s2plugin",
+              "sha256": "afdf8318a020e774aeef2b3ffc9d97f59e20eddc43354737d0924b5f1a33fbe2",
+              "size": 15124734
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-mailer-v0.1.5/mailer-0.1.5.s2plugin",
+              "sha256": "afdf8318a020e774aeef2b3ffc9d97f59e20eddc43354737d0924b5f1a33fbe2",
+              "size": 15124734
+            }
+          }
         }
       ]
     },
@@ -263,7 +474,19 @@
           "size": 17109027,
           "host_compat": ">=0.1.304 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-moderation-v0.13.1",
-          "source_digest": "sha256:15801ac8e3df424def1ace194c7cb57c8c0c9e710ef62cf1691311fa90f2e2e1"
+          "source_digest": "sha256:15801ac8e3df424def1ace194c7cb57c8c0c9e710ef62cf1691311fa90f2e2e1",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-moderation-v0.13.1/moderation-0.13.1.s2plugin",
+              "sha256": "4028a851aa93a9fe1ac105174f26233b20dfd4d499e190a4d1076c09474d7dcd",
+              "size": 17109027
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-moderation-v0.13.1/moderation-0.13.1.s2plugin",
+              "sha256": "4028a851aa93a9fe1ac105174f26233b20dfd4d499e190a4d1076c09474d7dcd",
+              "size": 17109027
+            }
+          }
         },
         {
           "version": "0.13.0",
@@ -272,7 +495,19 @@
           "size": 17108520,
           "host_compat": ">=0.1.304 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-moderation-v0.13.0",
-          "source_digest": "sha256:593b2f9ab0eefa0e5a2695983e16e63c9ecee6060ac813b7c972982cabae8c51"
+          "source_digest": "sha256:593b2f9ab0eefa0e5a2695983e16e63c9ecee6060ac813b7c972982cabae8c51",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-moderation-v0.13.0/moderation-0.13.0.s2plugin",
+              "sha256": "c78f9f440678df6181fad04fae259a801d7ab107b450676ca922ac395abe8515",
+              "size": 17108520
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-moderation-v0.13.0/moderation-0.13.0.s2plugin",
+              "sha256": "c78f9f440678df6181fad04fae259a801d7ab107b450676ca922ac395abe8515",
+              "size": 17108520
+            }
+          }
         }
       ]
     },
@@ -298,7 +533,19 @@
           "size": 15375914,
           "host_compat": ">=0.1.312 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-newapi-v0.1.2",
-          "source_digest": "sha256:cb18a39f6f3b63bd99143d82cf93b4ed436f5348039a8225a3d69f44efea7063"
+          "source_digest": "sha256:cb18a39f6f3b63bd99143d82cf93b4ed436f5348039a8225a3d69f44efea7063",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-newapi-v0.1.2/newapi-0.1.2.s2plugin",
+              "sha256": "0124f3a371edee13009cbb9835d3a6058ee35fa748f21e9fe498cd020d615165",
+              "size": 15375914
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-newapi-v0.1.2/newapi-0.1.2.s2plugin",
+              "sha256": "0124f3a371edee13009cbb9835d3a6058ee35fa748f21e9fe498cd020d615165",
+              "size": 15375914
+            }
+          }
         }
       ]
     },
@@ -318,13 +565,38 @@
       "builtin": true,
       "versions": [
         {
+          "version": "0.7.1",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-openai-v0.7.1",
+          "source_digest": "sha256:90814ca3eff95fb44f0bca01c2649b24a3a966d430b231a366a8c26581ef88e5",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-openai-v0.7.1/openai-0.7.1-linux-amd64.s2plugin",
+              "sha256": "45643d7f19de6640d9c3ab55532f4d061b717adbefa6aa09fd707b015a44f181",
+              "size": 8530489
+            }
+          }
+        },
+        {
           "version": "0.5.0",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-openai-v0.5.0/openai-0.5.0.s2plugin",
           "sha256": "7392f07b61456297157e9f87df93f8c9e7d9029ae979f90cdc4b3c7086135a61",
           "size": 15138880,
           "host_compat": ">=0.1.304 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-openai-v0.5.0",
-          "source_digest": "sha256:9e5cdf9ad7395169467495e318b4f269d3b6b2584bccc7a0d37713e073ae4e7b"
+          "source_digest": "sha256:9e5cdf9ad7395169467495e318b4f269d3b6b2584bccc7a0d37713e073ae4e7b",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-openai-v0.5.0/openai-0.5.0.s2plugin",
+              "sha256": "7392f07b61456297157e9f87df93f8c9e7d9029ae979f90cdc4b3c7086135a61",
+              "size": 15138880
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-openai-v0.5.0/openai-0.5.0.s2plugin",
+              "sha256": "7392f07b61456297157e9f87df93f8c9e7d9029ae979f90cdc4b3c7086135a61",
+              "size": 15138880
+            }
+          }
         }
       ]
     },
@@ -349,7 +621,19 @@
           "size": 15291190,
           "host_compat": ">=0.1.304 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-payment-v0.2.0",
-          "source_digest": "sha256:6264f9127876c11a59ba28a4cf087489ca3f3778049a1efbc1ada5edf15b08cb"
+          "source_digest": "sha256:6264f9127876c11a59ba28a4cf087489ca3f3778049a1efbc1ada5edf15b08cb",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-payment-v0.2.0/payment-0.2.0.s2plugin",
+              "sha256": "73bdc16dfdea31a93990b53e8347171bfe359d1e590c4a1b479a2083f58a578a",
+              "size": 15291190
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-payment-v0.2.0/payment-0.2.0.s2plugin",
+              "sha256": "73bdc16dfdea31a93990b53e8347171bfe359d1e590c4a1b479a2083f58a578a",
+              "size": 15291190
+            }
+          }
         }
       ]
     },
@@ -368,13 +652,38 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/relay",
       "versions": [
         {
+          "version": "0.6.1",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-relay-v0.6.1",
+          "source_digest": "sha256:81162133b9cb6a74151d2d8b8707b72ad81202db30dac192be30de4d0abc1630",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-relay-v0.6.1/relay-0.6.1-linux-amd64.s2plugin",
+              "sha256": "f73e8e01c26283357dfe6fb23ef90b7e9528aaf9e7fc713dab03d2984c154f9a",
+              "size": 8574961
+            }
+          }
+        },
+        {
           "version": "0.4.0",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-relay-v0.4.0/relay-0.4.0.s2plugin",
           "sha256": "84a9f266581f4482352b2dd5cbf8b089f05b513af3ce4d649ff0f32820dbd333",
           "size": 15138904,
           "host_compat": ">=0.1.304 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-relay-v0.4.0",
-          "source_digest": "sha256:059333811a9eadc931976e3655a65e4e2258acfb01ab9bfb3bd45f90a310d734"
+          "source_digest": "sha256:059333811a9eadc931976e3655a65e4e2258acfb01ab9bfb3bd45f90a310d734",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-relay-v0.4.0/relay-0.4.0.s2plugin",
+              "sha256": "84a9f266581f4482352b2dd5cbf8b089f05b513af3ce4d649ff0f32820dbd333",
+              "size": 15138904
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-relay-v0.4.0/relay-0.4.0.s2plugin",
+              "sha256": "84a9f266581f4482352b2dd5cbf8b089f05b513af3ce4d649ff0f32820dbd333",
+              "size": 15138904
+            }
+          }
         }
       ]
     },
@@ -400,7 +709,19 @@
           "size": 15389339,
           "host_compat": ">=0.1.304 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-sub2api-v0.1.2",
-          "source_digest": "sha256:6277161ced5f8f65bb5bfcca7ee4e77eba059a5015caadc02fd6ba32a7375da5"
+          "source_digest": "sha256:6277161ced5f8f65bb5bfcca7ee4e77eba059a5015caadc02fd6ba32a7375da5",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-sub2api-v0.1.2/sub2api-0.1.2.s2plugin",
+              "sha256": "576cd4e156a723ddcdbb34dd8b023fe8391b8c88efe8610cde9abdf50b691108",
+              "size": 15389339
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-sub2api-v0.1.2/sub2api-0.1.2.s2plugin",
+              "sha256": "576cd4e156a723ddcdbb34dd8b023fe8391b8c88efe8610cde9abdf50b691108",
+              "size": 15389339
+            }
+          }
         }
       ]
     },
@@ -426,7 +747,19 @@
           "size": 15150996,
           "host_compat": ">=0.1.304 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-typesafe-v0.1.1",
-          "source_digest": "sha256:143aea9a4595d6c2ec13894fb0d5acb2d6b1a4b0888ddc303e9d00d2b4d48fa1"
+          "source_digest": "sha256:143aea9a4595d6c2ec13894fb0d5acb2d6b1a4b0888ddc303e9d00d2b4d48fa1",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-typesafe-v0.1.1/typesafe-0.1.1.s2plugin",
+              "sha256": "0ea96bfcdec23f4bbb9891c99147419a0f22979cd64a6131a4e79d30387e2d86",
+              "size": 15150996
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-typesafe-v0.1.1/typesafe-0.1.1.s2plugin",
+              "sha256": "0ea96bfcdec23f4bbb9891c99147419a0f22979cd64a6131a4e79d30387e2d86",
+              "size": 15150996
+            }
+          }
         }
       ]
     },
@@ -445,13 +778,38 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/vertex",
       "versions": [
         {
+          "version": "0.3.1",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-vertex-v0.3.1",
+          "source_digest": "sha256:1167a7c2fd6013ad31e634cf8d21ee83867f4f0c3c0da7be9971af15df5a9d3f",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-vertex-v0.3.1/vertex-0.3.1-linux-amd64.s2plugin",
+              "sha256": "9d0765f4694ac9f23a0a5f4e3af2298e46cfe3dead2b2b2429bc4e4a23db8bfa",
+              "size": 8642107
+            }
+          }
+        },
+        {
           "version": "0.1.1",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-vertex-v0.1.1/vertex-0.1.1.s2plugin",
           "sha256": "be2d53b8a082a3cd0f9a863750cee08832b315b2094eb48861cc85bf2bcb3e43",
           "size": 15330868,
           "host_compat": ">=0.1.312 <0.2.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-vertex-v0.1.1",
-          "source_digest": "sha256:f5b37efc626ad3341c17757ff9bcae24c7c945b55ccc95dd0cb4aea9330f1210"
+          "source_digest": "sha256:f5b37efc626ad3341c17757ff9bcae24c7c945b55ccc95dd0cb4aea9330f1210",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-vertex-v0.1.1/vertex-0.1.1.s2plugin",
+              "sha256": "be2d53b8a082a3cd0f9a863750cee08832b315b2094eb48861cc85bf2bcb3e43",
+              "size": 15330868
+            },
+            "linux-arm64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-vertex-v0.1.1/vertex-0.1.1.s2plugin",
+              "sha256": "be2d53b8a082a3cd0f9a863750cee08832b315b2094eb48861cc85bf2bcb3e43",
+              "size": 15330868
+            }
+          }
         }
       ]
     }
