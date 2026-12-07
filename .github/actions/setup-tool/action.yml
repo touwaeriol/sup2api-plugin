@@ -8,7 +8,9 @@ inputs:
     description: Commit (or branch/tag) of touwaeriol/sup2api to build the tool from.
     # Pinned: a branch would let any push to sup2api change what every
     # registry check runs. Bump deliberately when the tool changes.
-    default: 57749e0073fcbf190010c76d7a391d4096e052ca # touwaeriol/sup2api develop, 2026-11-30
+    # Per-platform packages need a tool with artifacts in version files and
+    # the index, and registry add-artifact (sup2api thread #11).
+    default: 9184007986f1aeb3bf4d28e4331487861afee74b # touwaeriol/sup2api develop, 2026-12-06
 runs:
   using: composite
   steps:
