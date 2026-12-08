@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-07T12:42:22Z",
+  "generated_at": "2026-12-08T11:07:07Z",
   "publishers": [
     {
       "id": "sub2api",
@@ -467,6 +467,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/moderation",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.16.0",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-moderation-v0.16.0",
+          "source_digest": "sha256:2082ea62e01cd4f1648d65b8a46e7b939f238d08ef29a010f929479effe3764c",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-moderation-v0.16.0/moderation-0.16.0-linux-amd64.s2plugin",
+              "sha256": "d52a0c2d3829a0c2bcdf0fc424d8dea942e14d9c8acbe3d063b174bcd27f48a1",
+              "size": 9688091
+            }
+          }
+        },
         {
           "version": "0.13.1",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-moderation-v0.13.1/moderation-0.13.1.s2plugin",
