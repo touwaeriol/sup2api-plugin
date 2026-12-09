@@ -1,0 +1,13 @@
+{
+  "version": "0.7.2",
+  "host_compat": ">=0.3.5 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.7.2",
+  "source_digest": "sha256:e71780f2e00556196e5f9cd6dbb82d10d5057c887b710b2f38ea9f466729a66e",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.7.2/codex-0.7.2-linux-amd64.s2plugin",
+      "sha256": "066bd337ee9ab0799b9599bc1166a950b4aac68d86fe1e30909990c8f4c1d457",
+      "size": 16099140
+    }
+  }
+}
