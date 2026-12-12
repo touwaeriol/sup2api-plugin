@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-09T17:30:19Z",
+  "generated_at": "2026-12-12T06:26:16Z",
   "publishers": [
     {
       "id": "sub2api",
@@ -183,6 +183,32 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/codex",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.7.4",
+          "host_compat": ">=0.3.5 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.7.4",
+          "source_digest": "sha256:98b6e1a0b660ef99466da1f0a92ab0cdee0d9ae6020173f2b90460455c2d693c",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.7.4/codex-0.7.4-linux-amd64.s2plugin",
+              "sha256": "db3c72a05e75fc9e32e42166e3334086e0c4fa5e6c98005cd2ca377d70d3365f",
+              "size": 16135168
+            }
+          }
+        },
+        {
+          "version": "0.7.3",
+          "host_compat": ">=0.3.5 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.7.3",
+          "source_digest": "sha256:a436f80d96d3db54b793f8cccc4a895fb746812d7bf54904fc724f5442eb6f33",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.7.3/codex-0.7.3-linux-amd64.s2plugin",
+              "sha256": "840cb692a00a29ced5597a870e676804f2ad68c8ba93a2421273690f318b08b6",
+              "size": 16111093
+            }
+          }
+        },
         {
           "version": "0.7.2",
           "host_compat": ">=0.3.5 <0.4.0",
@@ -590,6 +616,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/openai",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.7.2",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-openai-v0.7.2",
+          "source_digest": "sha256:062234bad49236e9eb01ce453fe333027a6049129bb903b0e26b6a0cf73c0317",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-openai-v0.7.2/openai-0.7.2-linux-amd64.s2plugin",
+              "sha256": "4e3be87e47c0fb66fbac57105c3cc4e36ccdc79fcde4e87cfbc3988f6f3df72b",
+              "size": 8587478
+            }
+          }
+        },
         {
           "version": "0.7.1",
           "host_compat": ">=0.3.0 <0.4.0",
