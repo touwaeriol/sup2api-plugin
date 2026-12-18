@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-18T06:08:29Z",
+  "generated_at": "2026-12-18T13:24:36Z",
   "publishers": [
     {
       "id": "sub2api",
@@ -222,6 +222,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/codex",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.7.11",
+          "host_compat": ">=0.3.14 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.7.11",
+          "source_digest": "sha256:b1aa4c70545c4592161e05106e404168a125e2f20bfe325389c4c32c7c7f5e0a",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.7.11/codex-0.7.11-linux-amd64.s2plugin",
+              "sha256": "2cbc2e78a6c065da901630b014b75718403f4282d0f6cee96f6180b899f6e697",
+              "size": 16447870
+            }
+          }
+        },
         {
           "version": "0.7.10",
           "host_compat": ">=0.3.14 <0.4.0",
@@ -610,6 +623,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/modelcheck",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.3.4",
+          "host_compat": ">=0.3.15 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-modelcheck-v0.3.4",
+          "source_digest": "sha256:9b430e0d1f1e07c9eeebb1b747cd1c5d56bad280abcc2ecf4575b3ec22f2fa40",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-modelcheck-v0.3.4/modelcheck-0.3.4-linux-amd64.s2plugin",
+              "sha256": "0fe4e439609f8961c5efe259aef94504bbcf0c0993a9ef0d6b32ea055f2fca8d",
+              "size": 14338002
+            }
+          }
+        },
         {
           "version": "0.3.2",
           "host_compat": ">=0.3.15 <0.4.0",
