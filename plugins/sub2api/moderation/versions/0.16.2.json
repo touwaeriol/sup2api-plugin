@@ -1,0 +1,13 @@
+{
+  "version": "0.16.2",
+  "host_compat": ">=0.3.0 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-moderation-v0.16.2",
+  "source_digest": "sha256:61f94c682574dd1073dbf12d1ecce98a964ee74fb640d2e8176fea91c78e8636",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-moderation-v0.16.2/moderation-0.16.2-linux-amd64.s2plugin",
+      "sha256": "c8f645dbcbb1f80ab9cb3d8e92c8c97f08b1e041db7ca5d37bdd0688e59b790c",
+      "size": 9605337
+    }
+  }
+}

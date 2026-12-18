@@ -1,0 +1,13 @@
+{
+  "version": "0.7.3",
+  "host_compat": ">=0.3.0 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-openai-v0.7.3",
+  "source_digest": "sha256:563cc0fc9f09e7cf86d91af3daf91f027be675523a7b9d6485b62abe72e0d77c",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-openai-v0.7.3/openai-0.7.3-linux-amd64.s2plugin",
+      "sha256": "ee1f6d8d86e0794a15b2639f15d750ae43a9a5460f7f3ea256d1085fb8ca16bc",
+      "size": 8587207
+    }
+  }
+}

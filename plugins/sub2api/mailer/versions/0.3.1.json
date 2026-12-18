@@ -1,0 +1,13 @@
+{
+  "version": "0.3.1",
+  "host_compat": ">=0.3.0 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-mailer-v0.3.1",
+  "source_digest": "sha256:13a9e0e57aed4e4f869c9dc525b1e2a5aaf99ba3cf440b1deb8e47b55921f6b1",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-mailer-v0.3.1/mailer-0.3.1-linux-amd64.s2plugin",
+      "sha256": "b1efa76c9e5cbf802b74ea24e0642b4f226c3330fef5343af174abcde9a5b078",
+      "size": 8561986
+    }
+  }
+}

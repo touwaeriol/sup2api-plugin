@@ -1,0 +1,13 @@
+{
+  "version": "0.3.3",
+  "host_compat": ">=0.3.5 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-grok_build-v0.3.3",
+  "source_digest": "sha256:95b49c6fdfea79f4e9f39b35015865a0efc2fedd94006b7c984c3ab7de444e44",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-grok_build-v0.3.3/grok_build-0.3.3-linux-amd64.s2plugin",
+      "sha256": "9fdb2b8e9e920859ba16998941c9cd5e1e8bdd3797c395a2b5bfead130e3bcdf",
+      "size": 11914201
+    }
+  }
+}

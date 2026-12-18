@@ -1,0 +1,13 @@
+{
+  "version": "0.3.2",
+  "host_compat": ">=0.3.0 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-bedrock-v0.3.2",
+  "source_digest": "sha256:26c8ce58d670881ecf259c0e0749c091d571d93d14fcaf1c124b254a742c058a",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-bedrock-v0.3.2/bedrock-0.3.2-linux-amd64.s2plugin",
+      "sha256": "02fc849f381bc9a9a81b6bd416582cb69af07c4819ca5680a8bc94a52ccc61e6",
+      "size": 8743712
+    }
+  }
+}
