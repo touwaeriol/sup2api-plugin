@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-12T06:26:16Z",
+  "generated_at": "2026-12-18T06:08:01Z",
   "publishers": [
     {
       "id": "sub2api",
@@ -32,6 +32,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/anthropic",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.6.2",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-anthropic-v0.6.2",
+          "source_digest": "sha256:5ba0ab96642fe43bc2a2e91193aed3c3582c59c394a2d968d64a1843ea7b086b",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-anthropic-v0.6.2/anthropic-0.6.2-linux-amd64.s2plugin",
+              "sha256": "617acd3b1552f1667031d2fba74a333d040189a42ab14638b8e831626278c306",
+              "size": 8590398
+            }
+          }
+        },
         {
           "version": "0.6.1",
           "host_compat": ">=0.3.0 <0.4.0",
@@ -83,6 +96,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/azure-openai",
       "versions": [
         {
+          "version": "0.3.2",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-azure_openai-v0.3.2",
+          "source_digest": "sha256:8b8ec49e286807e24a40de40219ecf22a7f9ca0122f69b88b5b5a74babf3bc0b",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-azure_openai-v0.3.2/azure_openai-0.3.2-linux-amd64.s2plugin",
+              "sha256": "9ecff49dfcfad9cfffc813a91e0a0074558540977769fbc383842b8229bd8229",
+              "size": 8558734
+            }
+          }
+        },
+        {
           "version": "0.3.1",
           "host_compat": ">=0.3.0 <0.4.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-azure_openai-v0.3.1",
@@ -132,6 +158,19 @@
       "repo": "touwaeriol/sup2api",
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/bedrock",
       "versions": [
+        {
+          "version": "0.3.2",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-bedrock-v0.3.2",
+          "source_digest": "sha256:26c8ce58d670881ecf259c0e0749c091d571d93d14fcaf1c124b254a742c058a",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-bedrock-v0.3.2/bedrock-0.3.2-linux-amd64.s2plugin",
+              "sha256": "02fc849f381bc9a9a81b6bd416582cb69af07c4819ca5680a8bc94a52ccc61e6",
+              "size": 8743712
+            }
+          }
+        },
         {
           "version": "0.3.1",
           "host_compat": ">=0.3.0 <0.4.0",
@@ -183,6 +222,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/codex",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.7.10",
+          "host_compat": ">=0.3.14 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.7.10",
+          "source_digest": "sha256:6e202c7ac3ae20f441ae40e450bc2b7272f7beb8f5d035ad4d263389157f3e26",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.7.10/codex-0.7.10-linux-amd64.s2plugin",
+              "sha256": "9ad48367b4cf0076b72008686b0fbfd8740ad0d1d920fd9c3e4d7cc868e5976e",
+              "size": 16357321
+            }
+          }
+        },
         {
           "version": "0.7.4",
           "host_compat": ">=0.3.5 <0.4.0",
@@ -329,6 +381,19 @@
       "builtin": true,
       "versions": [
         {
+          "version": "0.9.1",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-dynweight-v0.9.1",
+          "source_digest": "sha256:a01e771068d8bc77fdc152004e5f9ef75edd1d25990553e1968b43d6de510f0e",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-dynweight-v0.9.1/dynweight-0.9.1-linux-amd64.s2plugin",
+              "sha256": "46e03215ecbe868144d7c62d25775e771d9153dabcbf2d39f10ebdfb1876af83",
+              "size": 8822996
+            }
+          }
+        },
+        {
           "version": "0.7.0",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-dynweight-v0.7.0/dynweight-0.7.0.s2plugin",
           "sha256": "705a95d97cf3b4568cb837201c4e5ac245c609dcda440e8feb4ee5da7251c230",
@@ -366,6 +431,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/gemini",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.6.2",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-gemini-v0.6.2",
+          "source_digest": "sha256:949f5ce9862d53ebf1e3df9da615780c494616e43b4738ff4e8fd2dbc0c81d15",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-gemini-v0.6.2/gemini-0.6.2-linux-amd64.s2plugin",
+              "sha256": "6a9e7467acfd566bf8d0a1ec9d2415918c1778fd74d88ee75354123322cb131f",
+              "size": 8684890
+            }
+          }
+        },
         {
           "version": "0.6.1",
           "host_compat": ">=0.3.0 <0.4.0",
@@ -418,6 +496,19 @@
       "builtin": true,
       "versions": [
         {
+          "version": "0.3.3",
+          "host_compat": ">=0.3.5 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-grok_build-v0.3.3",
+          "source_digest": "sha256:95b49c6fdfea79f4e9f39b35015865a0efc2fedd94006b7c984c3ab7de444e44",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-grok_build-v0.3.3/grok_build-0.3.3-linux-amd64.s2plugin",
+              "sha256": "9fdb2b8e9e920859ba16998941c9cd5e1e8bdd3797c395a2b5bfead130e3bcdf",
+              "size": 11914201
+            }
+          }
+        },
+        {
           "version": "0.3.2",
           "host_compat": ">=0.3.5 <0.4.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-grok_build-v0.3.2",
@@ -469,6 +560,19 @@
       "builtin": true,
       "versions": [
         {
+          "version": "0.3.1",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-mailer-v0.3.1",
+          "source_digest": "sha256:13a9e0e57aed4e4f869c9dc525b1e2a5aaf99ba3cf440b1deb8e47b55921f6b1",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-mailer-v0.3.1/mailer-0.3.1-linux-amd64.s2plugin",
+              "sha256": "b1efa76c9e5cbf802b74ea24e0642b4f226c3330fef5343af174abcde9a5b078",
+              "size": 8561986
+            }
+          }
+        },
+        {
           "version": "0.1.5",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-mailer-v0.1.5/mailer-0.1.5.s2plugin",
           "sha256": "afdf8318a020e774aeef2b3ffc9d97f59e20eddc43354737d0924b5f1a33fbe2",
@@ -492,6 +596,36 @@
       ]
     },
     {
+      "key": "modelcheck",
+      "publisher": "sub2api",
+      "name": {
+        "en": "Model Verification",
+        "zh": "模型检测"
+      },
+      "description": {
+        "en": "Checks that accounts answer as the model they claim. Only accounts that natively declare and serve an OpenAI, Anthropic or Gemini dialogue protocol are probed, on that protocol, through pluggable verifiers; the first is the Ikale digital fingerprint (Dubias), whose reference data is built into each plugin version. A round judges only when its top model has at least 75% confidence, and the verdict is the majority of the rounds (else \"low confidence\"); the last 5 verifications keep their answers and diagnostics. Rules pick the accounts and models by group, by chosen accounts of a group or per account; the platform's built-in timer re-checks them periodically, and an account whose fingerprint does not match can be disabled automatically. The account list marks the results.",
+        "zh": "核对账号是否真的是它声称的模型。只检测原生声明并开放 OpenAI、Anthropic 或 Gemini 对话协议的账号，在该协议上经可插拔的验证组件检测；首个组件是 Ikale 数字指纹（Dubias），参考库随插件版本内置。每轮第一名置信度不低于 75% 才判定，多数轮一致才得出结论（否则为\"置信度不足\"）；最近 5 次检测保留回答原文和诊断。规则可按分组、分组内的特定渠道或单个账号选择账号与模型；平台内置定时器周期巡检，指纹不符的账号可自动停用。账号列表用装饰器标记检测结果。"
+      },
+      "repo": "touwaeriol/sup2api",
+      "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/modelcheck",
+      "builtin": true,
+      "versions": [
+        {
+          "version": "0.3.2",
+          "host_compat": ">=0.3.15 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-modelcheck-v0.3.2",
+          "source_digest": "sha256:2e94b7bb35c81f17006318165be6a2f8bf5d2e3712e845f79313cc0998689ba9",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-modelcheck-v0.3.2/modelcheck-0.3.2-linux-amd64.s2plugin",
+              "sha256": "7d53a1f8933ad62a431e5604eca4d5511974d947f6f3e21a40e5166e1e10f742",
+              "size": 14326561
+            }
+          }
+        }
+      ]
+    },
+    {
       "key": "moderation",
       "publisher": "sub2api",
       "name": {
@@ -506,6 +640,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/moderation",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.16.2",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-moderation-v0.16.2",
+          "source_digest": "sha256:61f94c682574dd1073dbf12d1ecce98a964ee74fb640d2e8176fea91c78e8636",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-moderation-v0.16.2/moderation-0.16.2-linux-amd64.s2plugin",
+              "sha256": "c8f645dbcbb1f80ab9cb3d8e92c8c97f08b1e041db7ca5d37bdd0688e59b790c",
+              "size": 9605337
+            }
+          }
+        },
         {
           "version": "0.16.0",
           "host_compat": ">=0.3.0 <0.4.0",
@@ -579,6 +726,19 @@
       "builtin": true,
       "versions": [
         {
+          "version": "0.3.1",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-newapi-v0.3.1",
+          "source_digest": "sha256:cfae0724580828073f50de844563d6918104baca88afb8dcd948bdc3a23a8792",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-newapi-v0.3.1/newapi-0.3.1-linux-amd64.s2plugin",
+              "sha256": "ba704fe0ba7adb9dea0392801a6df5abe48f433b5c7b3c0cf178f1c246d636b7",
+              "size": 8688244
+            }
+          }
+        },
+        {
           "version": "0.1.2",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-newapi-v0.1.2/newapi-0.1.2.s2plugin",
           "sha256": "0124f3a371edee13009cbb9835d3a6058ee35fa748f21e9fe498cd020d615165",
@@ -616,6 +776,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/openai",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.7.3",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-openai-v0.7.3",
+          "source_digest": "sha256:563cc0fc9f09e7cf86d91af3daf91f027be675523a7b9d6485b62abe72e0d77c",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-openai-v0.7.3/openai-0.7.3-linux-amd64.s2plugin",
+              "sha256": "ee1f6d8d86e0794a15b2639f15d750ae43a9a5460f7f3ea256d1085fb8ca16bc",
+              "size": 8587207
+            }
+          }
+        },
         {
           "version": "0.7.2",
           "host_compat": ">=0.3.0 <0.4.0",
@@ -717,6 +890,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/relay",
       "versions": [
         {
+          "version": "0.6.2",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-relay-v0.6.2",
+          "source_digest": "sha256:e61df1fbe90d5f11bf60c44f1a2eef208a2d92162d4f3059f278fc2da6dfeda6",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-relay-v0.6.2/relay-0.6.2-linux-amd64.s2plugin",
+              "sha256": "fb0215e829f72f42c2fb2626282da584b66a930597b6725a570b5d10c95608da",
+              "size": 8564502
+            }
+          }
+        },
+        {
           "version": "0.6.1",
           "host_compat": ">=0.3.0 <0.4.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-relay-v0.6.1",
@@ -768,6 +954,19 @@
       "builtin": true,
       "versions": [
         {
+          "version": "0.3.1",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-sub2api-v0.3.1",
+          "source_digest": "sha256:965952a8562e4d0586c05254ca3f9e3833decbbd334bf381700c0b62024dc794",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-sub2api-v0.3.1/sub2api-0.3.1-linux-amd64.s2plugin",
+              "sha256": "a9e5f17798d0867758d6c35a361183c3b16671c70f00bf1b3960933d9868c143",
+              "size": 8704896
+            }
+          }
+        },
+        {
           "version": "0.1.2",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-sub2api-v0.1.2/sub2api-0.1.2.s2plugin",
           "sha256": "576cd4e156a723ddcdbb34dd8b023fe8391b8c88efe8610cde9abdf50b691108",
@@ -806,6 +1005,19 @@
       "builtin": true,
       "versions": [
         {
+          "version": "0.3.1",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-typesafe-v0.3.1",
+          "source_digest": "sha256:cb4247c90c390f213c15740f61948ec9b7f8d86544da6b8a086ca572b26a3061",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-typesafe-v0.3.1/typesafe-0.3.1-linux-amd64.s2plugin",
+              "sha256": "cc4104f14730b00732a3cff7d4a156cc3ee305e10efabd355d4178f7bdffb9c2",
+              "size": 8565487
+            }
+          }
+        },
+        {
           "version": "0.1.1",
           "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-typesafe-v0.1.1/typesafe-0.1.1.s2plugin",
           "sha256": "0ea96bfcdec23f4bbb9891c99147419a0f22979cd64a6131a4e79d30387e2d86",
@@ -842,6 +1054,19 @@
       "repo": "touwaeriol/sup2api",
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/vertex",
       "versions": [
+        {
+          "version": "0.3.2",
+          "host_compat": ">=0.3.0 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-vertex-v0.3.2",
+          "source_digest": "sha256:e8c1485d3c1dce0860744b149823123b10085fb2e0bc0764aacd99cd0c193df6",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-vertex-v0.3.2/vertex-0.3.2-linux-amd64.s2plugin",
+              "sha256": "c644b2d3142cef9fedee05265f268a7bc3db46b8acd5af08f2ea2cb8a84819b9",
+              "size": 8647089
+            }
+          }
+        },
         {
           "version": "0.3.1",
           "host_compat": ">=0.3.0 <0.4.0",
