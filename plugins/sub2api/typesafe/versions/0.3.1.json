@@ -1,0 +1,13 @@
+{
+  "version": "0.3.1",
+  "host_compat": ">=0.3.0 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-typesafe-v0.3.1",
+  "source_digest": "sha256:cb4247c90c390f213c15740f61948ec9b7f8d86544da6b8a086ca572b26a3061",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-typesafe-v0.3.1/typesafe-0.3.1-linux-amd64.s2plugin",
+      "sha256": "cc4104f14730b00732a3cff7d4a156cc3ee305e10efabd355d4178f7bdffb9c2",
+      "size": 8565487
+    }
+  }
+}

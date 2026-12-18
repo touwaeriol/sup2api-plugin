@@ -1,0 +1,13 @@
+{
+  "version": "0.3.2",
+  "host_compat": ">=0.3.15 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-modelcheck-v0.3.2",
+  "source_digest": "sha256:2e94b7bb35c81f17006318165be6a2f8bf5d2e3712e845f79313cc0998689ba9",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-modelcheck-v0.3.2/modelcheck-0.3.2-linux-amd64.s2plugin",
+      "sha256": "7d53a1f8933ad62a431e5604eca4d5511974d947f6f3e21a40e5166e1e10f742",
+      "size": 14326561
+    }
+  }
+}

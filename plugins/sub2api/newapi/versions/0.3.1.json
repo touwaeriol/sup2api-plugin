@@ -1,0 +1,13 @@
+{
+  "version": "0.3.1",
+  "host_compat": ">=0.3.0 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-newapi-v0.3.1",
+  "source_digest": "sha256:cfae0724580828073f50de844563d6918104baca88afb8dcd948bdc3a23a8792",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-newapi-v0.3.1/newapi-0.3.1-linux-amd64.s2plugin",
+      "sha256": "ba704fe0ba7adb9dea0392801a6df5abe48f433b5c7b3c0cf178f1c246d636b7",
+      "size": 8688244
+    }
+  }
+}
