@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-18T13:23:52Z",
+  "generated_at": "2026-12-21T22:06:37Z",
   "publishers": [
     {
       "id": "sub2api",
@@ -223,6 +223,19 @@
       "builtin": true,
       "versions": [
         {
+          "version": "0.8.4",
+          "host_compat": ">=0.3.21 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.8.4",
+          "source_digest": "sha256:5f7bb11c8557bd0399d4a63def22fc789ef866f48872bddbd80794f55086942b",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.8.4/codex-0.8.4-linux-amd64.s2plugin",
+              "sha256": "ee94b91d2603a339dcf9b29b383f582769d11898e1ad2059f1c6f15943da31cf",
+              "size": 16932523
+            }
+          }
+        },
+        {
           "version": "0.7.11",
           "host_compat": ">=0.3.14 <0.4.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.7.11",
@@ -393,6 +406,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/dynweight",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.9.2",
+          "host_compat": ">=0.3.23 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-dynweight-v0.9.2",
+          "source_digest": "sha256:6e43ecb207e63e0a51c46a386b73b955d096b6a588fe8a81a7b6ec7f27e45d68",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-dynweight-v0.9.2/dynweight-0.9.2-linux-amd64.s2plugin",
+              "sha256": "a6c08c81b3c006768d5b2b1aa7a7f71ef9482daa8cab594831962a0dfd35aac4",
+              "size": 8822420
+            }
+          }
+        },
         {
           "version": "0.9.1",
           "host_compat": ">=0.3.0 <0.4.0",
@@ -624,6 +650,19 @@
       "builtin": true,
       "versions": [
         {
+          "version": "0.3.7",
+          "host_compat": ">=0.3.24 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-modelcheck-v0.3.7",
+          "source_digest": "sha256:fc73dfd690e2d15c042c65523a404f32c7ae95ebd51cc7ef8de9b289dec5e953",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-modelcheck-v0.3.7/modelcheck-0.3.7-linux-amd64.s2plugin",
+              "sha256": "70d5768a7dff1581c852b6d43847fa7547491f312fd5671095fe38f874a682e7",
+              "size": 14352127
+            }
+          }
+        },
+        {
           "version": "0.3.4",
           "host_compat": ">=0.3.15 <0.4.0",
           "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-modelcheck-v0.3.4",
@@ -666,6 +705,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/moderation",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.16.3",
+          "host_compat": ">=0.3.23 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-moderation-v0.16.3",
+          "source_digest": "sha256:b123c262897de96fd59dd0550a496e7553b8d9e3fce1a27ca5b8955129db2362",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-moderation-v0.16.3/moderation-0.16.3-linux-amd64.s2plugin",
+              "sha256": "e560c7bddd89fafe7496dd128e31597ff4711153b56b85d0b6aa013da66ad98b",
+              "size": 9592556
+            }
+          }
+        },
         {
           "version": "0.16.2",
           "host_compat": ">=0.3.0 <0.4.0",
