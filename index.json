@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-22T09:12:10Z",
+  "generated_at": "2026-12-22T13:59:48Z",
   "publishers": [
     {
       "id": "sub2api",
@@ -222,6 +222,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/codex",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.8.8",
+          "host_compat": ">=0.3.21 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.8.8",
+          "source_digest": "sha256:a506b50bf112818648931f0cf76a8a25b6233defa2b3c0619b0757980d8f3def",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.8.8/codex-0.8.8-linux-amd64.s2plugin",
+              "sha256": "9e918db1d9de7522f7bb9e9cf9734e877a3294dc7971ce545dab90423f8c0963",
+              "size": 17089433
+            }
+          }
+        },
         {
           "version": "0.8.7",
           "host_compat": ">=0.3.21 <0.4.0",
