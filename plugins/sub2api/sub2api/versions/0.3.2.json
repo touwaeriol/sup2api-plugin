@@ -1,0 +1,13 @@
+{
+  "version": "0.3.2",
+  "host_compat": ">=0.3.28 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-sub2api-v0.3.2",
+  "source_digest": "sha256:94ae1e58a8c68f4879640bf3c351cd4734453b5ac942b215bcb9f27451284969",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-sub2api-v0.3.2/sub2api-0.3.2-linux-amd64.s2plugin",
+      "sha256": "a73a1969f6bfb1ccc79a0d5c2e8fd9a77461186f8973bfc2757107b39e8165be",
+      "size": 8668328
+    }
+  }
+}

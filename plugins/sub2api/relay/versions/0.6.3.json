@@ -1,0 +1,13 @@
+{
+  "version": "0.6.3",
+  "host_compat": ">=0.3.28 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-relay-v0.6.3",
+  "source_digest": "sha256:1a2ab1a4b7bc865e16fcc401d781198ebc20b54fbe6c839c69ed2fbfda698ba3",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-relay-v0.6.3/relay-0.6.3-linux-amd64.s2plugin",
+      "sha256": "adc3d2bba19e71783f0342193744dce78b8d8b9a2bb0309b5f74d239fc207995",
+      "size": 8589310
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "0.6.4",
+  "host_compat": ">=0.3.28 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-anthropic-v0.6.4",
+  "source_digest": "sha256:f18e066bd9a5c77bbd7a565a0948c43c9988e165594c0a0b71d1e97801a9c461",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-anthropic-v0.6.4/anthropic-0.6.4-linux-amd64.s2plugin",
+      "sha256": "1d8a2170dba4843b61a642da61da15dd8563bb551a29ab4198eaa06efaa2ff95",
+      "size": 8548334
+    }
+  }
+}
