@@ -1,0 +1,13 @@
+{
+  "version": "0.9.3",
+  "host_compat": ">=0.3.23 <0.4.0",
+  "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-dynweight-v0.9.3",
+  "source_digest": "sha256:320fc7207f4015635dc2fedbcfd5092f62e308f8c7c23191454014e556f3e6ab",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-dynweight-v0.9.3/dynweight-0.9.3-linux-amd64.s2plugin",
+      "sha256": "ea58fcf9f19a080c47c2b12b7298db2b6391ecc188fa2e191f7e82a2364c110d",
+      "size": 8806056
+    }
+  }
+}
