@@ -10,7 +10,7 @@ inputs:
     # registry check runs. Bump deliberately when the tool changes.
     # Per-platform packages need a tool with artifacts in version files and
     # the index, and registry add-artifact (sup2api thread #11).
-    default: 9184007986f1aeb3bf4d28e4331487861afee74b # touwaeriol/sup2api develop, 2026-12-06
+    default: c4509f79a2a9330018087ff662e970052430ccd0 # touwaeriol/sup2api develop, 2026-12-29
 runs:
   using: composite
   steps:
