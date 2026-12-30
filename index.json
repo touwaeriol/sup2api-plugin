@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-28T19:10:48Z",
+  "generated_at": "2026-12-30T18:10:20Z",
   "publishers": [
     {
       "id": "sub2api",
@@ -89,6 +89,36 @@
               "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-anthropic-v0.4.0/anthropic-0.4.0.s2plugin",
               "sha256": "eb0719bb0ed6955266c444abb84cf511f9ecb6d73d721fa3f0d96b660c025108",
               "size": 15117676
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "antigravity",
+      "publisher": "sub2api",
+      "name": {
+        "en": "Google Antigravity",
+        "zh": "Google Antigravity"
+      },
+      "description": {
+        "en": "Forwards native Gemini /v1beta/models/{model} and /v1/models/{model} (:generateContent, :streamGenerateContent, :countTokens) and core-converted /v1/chat/completions, /v1/responses, and /v1/messages requests to a dedicated antigravity-hub service using per-account API keys (agh_ak_...). Real Google OAuth tokens, residential proxies, single-flight token refresh, and client sessions stay isolated inside antigravity-hub. Only for the account owner's own use with their own Google AI subscription; do not pool several people's accounts or resell access.",
+        "zh": "通过单账号专属密钥（agh_ak_...）将原生 Gemini /v1beta/models/{model} 与 /v1/models/{model}（:generateContent、:streamGenerateContent、:countTokens）以及经核心转换的 /v1/chat/completions、/v1/responses 与 /v1/messages 请求转发至独立的 antigravity-hub 服务。真实 Google OAuth 令牌、住宅代理、单飞令牌刷新与客户端会话统一收敛在 antigravity-hub 内隔离运行。仅用于账号所有者用自己的 Google AI 订阅自用；不得把多人账号做成号池对外出售。"
+      },
+      "repo": "touwaeriol/sup2api",
+      "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/antigravity",
+      "builtin": true,
+      "versions": [
+        {
+          "version": "0.1.2",
+          "host_compat": ">=0.3.34 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-antigravity-v0.1.2",
+          "source_digest": "sha256:1813580fec47e1826a392bd0bc85674b21ec2ed4482dbf0758fe680334f09b92",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-antigravity-v0.1.2/antigravity-0.1.2-linux-amd64.s2plugin",
+              "sha256": "435b638ade2a81c8353119004a8b38f2af086165b3b34bf53c06eda73c82f946",
+              "size": 8890107
             }
           }
         }
@@ -235,6 +265,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/codex",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.9.10",
+          "host_compat": ">=0.3.34 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-codex-v0.9.10",
+          "source_digest": "sha256:33adabcb60ce4c3efbd974c94d91b1d69ab21b67c251bc8b443d8638a715fb4d",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-codex-v0.9.10/codex-0.9.10-linux-amd64.s2plugin",
+              "sha256": "7de6088e121c7d100cc9d4c8d5bb4520a55e886d27048b398eb456039c5eeccd",
+              "size": 8977558
+            }
+          }
+        },
         {
           "version": "0.9.6",
           "host_compat": ">=0.3.31 <0.4.0",
@@ -644,13 +687,26 @@
         "zh": "xAI（Grok Build）"
       },
       "description": {
-        "en": "Serves /v1/responses, /v1/chat/completions, /v1/images/generations, /v1/images/edits and Grok Imagine video/audio endpoints (/grok/v1/videos/*, /grok/v1/tts, /grok/v1/stt) using official xAI Grok Build logins (OAuth PKCE, Device Code, or ephemeral Web SSO conversion). Outbound traffic aligns with official xai-org/grok-build v1.0.45 headers, zstd compression toward cli-chat-proxy.grok.com, and the Rust sub2api-grok-cli rustls HTTP/2 transport.",
-        "zh": "通过官方 xAI Grok Build 登录（OAuth PKCE、设备码或一次性 Web SSO 转换）提供 /v1/responses、/v1/chat/completions、/v1/images/generations、/v1/images/edits 以及 Grok Imagine 视频与语音接口（/grok/v1/videos/*、/grok/v1/tts、/grok/v1/stt）。出站请求完整对齐官方 xai-org/grok-build 1.0.45 请求头、cli-chat-proxy.grok.com 的 zstd 压缩与 Rust sub2api-grok-cli 的 rustls HTTP/2 传输栈。"
+        "en": "Serves /v1/responses, /v1/chat/completions, /v1/images/generations, /v1/images/edits and the Grok Imagine video and voice endpoints (/grok/v1/videos/*, /grok/v1/tts, /grok/v1/stt) with xAI Grok Build accounts. Every request goes to your own grok-hub with the account's dedicated key (gkh_ak_...); grok-hub signs accounts in (OAuth PKCE, Device Code, one-time Web SSO conversion), keeps and renews their tokens and talks to xAI. The plugin stores only the account's key and its grok-hub id.",
+        "zh": "用 xAI Grok Build 账号提供 /v1/responses、/v1/chat/completions、/v1/images/generations、/v1/images/edits 以及 Grok Imagine 视频与语音接口（/grok/v1/videos/*、/grok/v1/tts、/grok/v1/stt）。所有请求经单号专属密钥（gkh_ak_...）转发至独立部署的 grok-hub，由 grok-hub 负责登录授权（OAuth PKCE、设备码、一次性 Web SSO 转换）、保管与续期令牌并访问 xAI；插件只保存单号密钥和 grok-hub 账号 ID。"
       },
       "repo": "touwaeriol/sup2api",
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/grok-build",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.4.2",
+          "host_compat": ">=0.3.34 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-grok_build-v0.4.2",
+          "source_digest": "sha256:c7f2bd60d1f119c87afab662adf4942411cfba026598600ad21c3324204087e2",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-grok_build-v0.4.2/grok_build-0.4.2-linux-amd64.s2plugin",
+              "sha256": "183d4aaa48ac966adaab34d34855e667c8397b30cb7ff742610319735dadf4e6",
+              "size": 8760018
+            }
+          }
+        },
         {
           "version": "0.3.3",
           "host_compat": ">=0.3.5 <0.4.0",
@@ -835,6 +891,19 @@
       "source": "https://github.com/touwaeriol/sup2api/tree/develop/next/plugins/moderation",
       "builtin": true,
       "versions": [
+        {
+          "version": "0.16.4",
+          "host_compat": ">=0.3.23 <0.4.0",
+          "release_url": "https://github.com/touwaeriol/sup2api/releases/tag/plugin-moderation-v0.16.4",
+          "source_digest": "sha256:7fbe613e4c943e6de4381a88195074b3fbdad8733b572836f9b97606ce152f86",
+          "artifacts": {
+            "linux-amd64": {
+              "url": "https://github.com/touwaeriol/sup2api/releases/download/plugin-moderation-v0.16.4/moderation-0.16.4-linux-amd64.s2plugin",
+              "sha256": "37c5aac6e98aadf48a3e9ec2657637330b6644c2aed5fe589f46bf5b46330fa9",
+              "size": 9617876
+            }
+          }
+        },
         {
           "version": "0.16.3",
           "host_compat": ">=0.3.23 <0.4.0",
