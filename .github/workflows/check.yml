@@ -29,7 +29,7 @@ concurrency:
 
 jobs:
   registry-check:
-    runs-on: namespace-profile-linux-amd64
+    runs-on: ${{ vars.KILN_SPOT == 'true' && (!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) && format('gcp-spot-linux-{0}-{1}', github.run_id, github.run_attempt) || 'ubuntu-latest' }}
     env:
       # Only maintainers can push this repository's develop branch.
       PROMOTION: ${{ github.event.pull_request.base.ref == 'main' && github.event.pull_request.head.ref == 'develop' && github.event.pull_request.head.repo.full_name == github.repository }}
