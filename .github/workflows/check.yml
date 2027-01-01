@@ -12,6 +12,7 @@
 # comment on fork PRs. The PR is checked out as data only (head/ = its merge
 # ref, base/ = its base commit); nothing from head/ is ever executed.
 name: check
+run-name: check from repository ${{ github.event.pull_request.head.repo.id }}
 
 on:
   pull_request_target:
