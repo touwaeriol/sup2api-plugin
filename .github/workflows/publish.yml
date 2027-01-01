@@ -25,7 +25,7 @@ jobs:
   index:
     # A manual run from a tag is refused: channels are branches.
     if: github.ref_type == 'branch'
-    runs-on: namespace-profile-linux-amd64
+    runs-on: ${{ vars.KILN_SPOT == 'true' && format('gcp-spot-linux-{0}-{1}', github.run_id, github.run_attempt) || 'ubuntu-latest' }}
     env:
       INDEX_BRANCH: index-${{ github.ref_name }}
     steps:
