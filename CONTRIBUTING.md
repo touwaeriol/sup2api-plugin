@@ -84,7 +84,7 @@ sub2api-plugin index --registry . --out index.json                            # 
    sub2api-plugin registry add-version --registry . --plugin acme/hello --tag v1.2.0  # 或指定 tag
    ```
 
-   发布者 `sub2api` 的插件可以只写 key（`--plugin codex`）。**一个仓库发布多个插件时必须带 `--tag`**（例如第一方插件都在 `touwaeriol/sup2api`）：不带时工具取的是整个仓库的最新 Release，很可能是别的插件或核心的 Release。
+   发布者 `sub2api` 的插件可以只写 key（`--plugin gemini`）。**一个仓库发布多个插件时必须带 `--tag`**（例如第一方插件都在 `touwaeriol/sup2api`）：不带时工具取的是整个仓库的最新 Release，很可能是别的插件或核心的 Release。
 
    工具会下载全部平台包、计算 sha256 和大小、读取包内清单，写出 `plugins/<publisher>/<key>/versions/<version>.json`，`artifacts` 按平台列出各包。请勿手改这个文件。设置了 `GITHUB_TOKEN` 环境变量时工具会带上它，避免 GitHub API 限流。
 4. 向 `develop` 提 PR（只包含这一个版本文件）。提交 PR 的账号必须在发布者的 `github` 列表里。`check` 会重新下载包并核对，并在 PR 评论里列出与上一版相比新增的宿主权限（标出高风险项）、用户权限、数据库迁移和出口域名。检查通过即可合并；合并后测试频道的索引随即更新（raw 地址有几分钟缓存），在核心的插件市场切到测试频道即可看到；维护者把 `develop` 晋级到 `main` 后出现在正式频道。
