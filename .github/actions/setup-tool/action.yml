@@ -10,7 +10,7 @@ inputs:
     # registry check runs. Bump deliberately when the tool changes.
     # Per-platform packages need a tool with artifacts in version files and
     # the index, and registry add-artifact (sup2api thread #11).
-    default: 14545012d751217016d672a72c330dadb7e1ce66 # touwaeriol/sup2api main 0.3.35, 2026-12-30
+    default: d44a74f3f9e27f3914795a9545cc16a9c3f7a858 # touwaeriol/sup2api main 0.3.38
 runs:
   using: composite
   steps:
@@ -19,7 +19,10 @@ runs:
         repository: touwaeriol/sup2api
         ref: ${{ inputs.ref }}
         path: tool-src
-        sparse-checkout: next
+        sparse-checkout: |
+          next
+          sdk
+          runtime-contract
         persist-credentials: false
     - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
       with:
